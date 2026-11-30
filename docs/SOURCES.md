@@ -1,0 +1,84 @@
+# Sources
+
+Références utilisées pour rédiger ce tutoriel.
+
+- Ports pour les protocoles SMTP, POP3 et IMAP : <https://nuntly.com/rfc>
+- Request for comment :
+  - <https://web.maths.unsw.edu.au/~lafaye/CCM/internet/rfc.htm>
+  - <https://www.rfc-editor.org/rfc/rfc2821.txt>
+- RFC 8314 : Cleartext Considered Obsolete: Use of TLS for Email Submission and Access : <https://www.bortzmeyer.org/8314.pdf>
+- RFC 1939 : STD 53: Post Office Protocol - Version 3 : <https://www.rfc-editor.org/info/rfc1939/>
+- Transport Layer Security : <https://fr.wikipedia.org/wiki/Transport_Layer_Security>
+- STARTTLS : <https://secria.me/glossary/starttls/>
+- Source pour les horloges et leurs importances à être synchronisées dans toutes les machines : <https://learn.microsoft.com/fr-fr/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/maximum-tolerance-for-computer-clock-synchronization>
+- Comment changer le nom d'un Windows Server 2022 : <https://support.binarylane.com.au/support/solutions/articles/11000129152-how-to-change-hostname-server-name-in-windows-server-2022>
+- Adresse IP : Définition et explication : <https://www.fortinet.com/fr/resources/cyberglossary/what-is-ip-address>
+- Masque de sous-réseau : <https://www.lenovo.com/be/fr/glossary/netmask/>
+- Le DNS : <https://www.cloudflare.com/fr-fr/learning/dns/what-is-dns/>
+- C'est quoi l'adresse de bouclage 127.0.0.1 ? : <https://fr.infobyip.com/ip-127.0.0.1.html>
+- Install Active Directory Domain Services : <https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100->
+- Passerelle par défaut : <https://www.formip.com/pages/blog/passerelle-par-defaut>
+- Notions de domaine, domaine enfant, domaine racine, arbre, forêt : <https://www.it-connect.fr/chapitres/domaine-arbre-et-foret/>
+- Pour tout ce qui est installation réseau niveau VirtualBox : <https://docs.oracle.com/en/virtualization/virtualbox/7.0/user/networkingdetails.html>
+- Le catalogue global (GC) : <https://www.ibm.com/docs/en/was/8.5.5?topic=authentication-microsoft-active-directory-global-catalog>
+- NETBIOS :
+  - <https://community.cisco.com/t5/networking-knowledge-base/netbios/ta-p/3116794>
+  - <https://www.techtarget.com/news/NetBIOS-Network-Basic-Input-Output-System/862493/>
+- Comment tester le DNS : <https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/verify-dns-functionality-to-support-directory-replication>
+- Comment créer des utilisateurs avec l'Active Directory : <https://www.youtube.com/watch?v=uXIeUHvtH7o>
+- Resolvectl : Écrire dans ligne de commande Ubuntu `man resolvectl`. C'est une commande permettant de se documenter sur beaucoup de commandes et de leurs fonctions. Je l'ai trouvé en ayant fait au préalable `man -k dns`
+- Configuration du serveur DNS dans le serveur Ubuntu avec le fichier yaml : <https://netplan.readthedocs.io/en/stable/netplan-yaml/>
+- Pour la commande permettant de vérifier les enregistrement côté zone AD : <https://www.it-connect.fr/active-directory-les-enregistrements-dns-indispensables/>
+- Les commandes chmod et chown : <https://www.leshirondellesdunet.com/chmod-et-chown>
+- Protocole LDAP : <https://www.rfc-editor.org/info/rfc4511/>
+- Comment créer une OU : <https://medium.com/@egamezme/creating-an-organizational-unit-ou-7eb7ed187284>
+- Postfix :
+  - <https://www.postfix.org/>
+  - <https://stackshare.io/postfix>
+  - <https://postfix.traduc.org/index.php/LDAP_README.html>
+- Table LDAP : <https://www.postfix.org/ldap_table.5.html>
+- groupadd, commande linux pour ajouter un groupe : <https://www.geeksforgeeks.org/linux-unix/groupadd-command-in-linux-with-examples/>
+- useradd, pour ajouter un utilisateur : <https://www.geeksforgeeks.org/linux-unix/useradd-command-in-linux-with-examples/>
+- mkdir : <https://man7.org/linux/man-pages/man1/mkdir.1.html>
+- Fichier nologin pour empêcher les connexion : <https://man7.org/linux/man-pages/man8/nologin.8.html>
+- Dovecot : <https://en.wikipedia.org/wiki/Dovecot_(software)>
+- How to configure Postfix with dovecot lmtp and virtual mailbox : <https://akensai.com/how-to-configure-postfix-with-dovecot-lmtp-and-virtual-mailbox-domains-for-multi-domain-email-hosting-on-ubuntu-server/>
+- Variable de configuration : <https://doc.dovecot.org/2.3/configuration_manual/config_file/config_variables/>
+- Comment configurer Maildir, stockage Dovecot : <https://doc.dovecot.org/2.3/configuration_manual/mail_location/Maildir/>
+- LDAP authentification :
+  - <https://doc.dovecot.org/2.3/configuration_manual/authentication/ldap/>
+  - <https://doc.dovecot.org/2.3/configuration_manual/authentication/ldap_bind/#authentication-ldap-bind>
+  - <https://doc.dovecot.org/2.3/configuration_manual/authentication/ldap_passwords/#authentication-ldap-passwords>
+  - <https://doc.dovecotpro.com/3.0.3/core/config/auth/databases/ldap.html#authentication-binds>
+- Netplan with Ubuntu : <https://www.youtube.com/watch?v=pvL4lrV5nHE>
+- ObjectClass : <https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-adts/1de0b9e3-6cc6-4a8c-b9da-715dc301645b>
+- RFC LDAP : <https://www.rfc-editor.org/info/rfc2253/>
+- Userdb, passdb : c'est quoi : <https://doc.dovecot.org/2.4.5/core/config/auth/passdb.html#password-databases-passdb>
+- RFC 2033 : Local Mail Transfert Protocol : <https://datatracker.ietf.org/doc/html/rfc2033>
+- LMTP : <https://doc.dovecot.org/2.4.5/core/config/delivery/lmtp.html>
+- Commnent configurer postfix et dovecot ensemble : <https://doc.dovecot.org/2.3/configuration_manual/howto/postfix_dovecot_lmtp/>
+- Les settings de Dovecot : <https://doc.dovecot.org/main/core/summaries/settings.html#auth_username_format>
+- Authentification SASL : <https://www.freekb.net/Article?id=764>
+- Introduction au SASL : <https://docs.oracle.com/cd/E23824_01/html/819-2145/sasl.intro.20.html>
+- Smtpd : commandes pour l'envoi de mail + explications : <https://www.postfix.org/smtpd.8.html>
+- Configuration mail :
+  - <https://linux.die.net/man/5/postconf>
+  - <https://linux.die.net/man/8/smtpd>
+  - <https://linux.die.net/man/8/lmtp>
+  - <https://linux.die.net/man/1/doveconf>
+- UFW : <https://manpages.ubuntu.com/manpages/trusty/man8/ufw.8.html>
+- Les tests TLS avec openssl : <https://linux.die.net/man/1/s_client>
+- Thunderbird :
+  - <https://manpages.debian.org/experimental/thunderbird/thunderbird.1.en.html>
+  - <https://www.youtube.com/watch?v=icZDnQJuJ-4>
+  - <https://www.youtube.com/watch?v=VYXderV7tgo>
+  - <https://www.youtube.com/watch?v=PZSyLeIHziE>
+  - <https://mozillathunderbirdconfiguration.pages.dev/>
+- Problème de Configuration Thunderbird :
+  - <https://support.mozilla.org/en-US/questions/1549264>
+  - <https://stackoverflow.com/questions/65003655/thunderbird-keeps-asking-me-to-add-security-exception>
+  - <https://www.ecenica.com/support/answer/fix-thunderbird-add-security-exception/>
+
+---
+
+[← 08-client-thunderbird](08-client-thunderbird.md)
